@@ -1,30 +1,96 @@
-# RubberduckStudioFrontend
+# 🦆 RubberDuck Studio Frontend
 
-This project was generated using [Angular CLI](https://github.com/angular/angular-cli) version 20.0.0.
+**Una interfaz Angular moderna para conversaciones reflexivas con tu pato de goma virtual.**
 
-## Development server
+RubberDuck Studio es una aplicación que te permite mantener conversaciones interactivas con un "pato de goma" virtual que puede ayudarte a reflexionar sobre tus ideas, debug de código, mentoría y momentos zen.
 
-To start a local development server, run:
+## ✨ Características
+
+- 🎯 **4 Modos de Conversación**: Focus, Debug, Mentor, Zen
+- 💬 **Interfaz tipo Terminal**: Diseño limpio y minimalista
+- 💾 **Historial Persistente**: Guarda las últimas 10 conversaciones
+- 🔄 **Tiempo Real**: Conexión con backend Node.js
+- 🎨 **Tema Oscuro**: Optimizado para largas sesiones de coding
+- ⌨️ **Atajos de Teclado**: Enter para enviar, Shift+Enter para nueva línea
+
+## 🚀 Inicio Rápido
+
+### Prerrequisitos
+- Node.js 18+
+- Angular CLI 20+
+- Backend RubberDuck Studio corriendo en puerto 8080
+
+### Instalación
+
+```bash
+# Clonar el repositorio
+git clone https://github.com/YamiCueto/rubberduck-studio-frontend.git
+cd rubberduck-studio-frontend
+
+# Instalar dependencias
+npm install
+
+# Iniciar servidor de desarrollo
+npm start
+```
+
+## 🛠️ Desarrollo
+
+Para iniciar el servidor de desarrollo:
 
 ```bash
 ng serve
 ```
 
-Once the server is running, open your browser and navigate to `http://localhost:4200/`. The application will automatically reload whenever you modify any of the source files.
+La aplicación estará disponible en `http://localhost:4200/` y se recargará automáticamente cuando modifiques los archivos.
 
-## Code scaffolding
+## 📡 API Backend
 
-Angular CLI includes powerful code scaffolding tools. To generate a new component, run:
+La aplicación se conecta al backend en `http://localhost:8080/api/duck/reflect` con el siguiente formato:
 
-```bash
-ng generate component component-name
+**Request:**
+```json
+{
+  "prompt": "Mi mensaje al pato",
+  "mode": "Focus"
+}
 ```
 
-For a complete list of available schematics (such as `components`, `directives`, or `pipes`), run:
-
-```bash
-ng generate --help
+**Response:**
+```json
+{
+  "responseText": "Respuesta reflexiva del pato"
+}
 ```
+
+## 🏗️ Arquitectura
+
+- **Framework**: Angular 20 con Standalone Components
+- **Estilos**: CSS inline con tema oscuro
+- **HTTP Client**: Axios para requests al backend
+- **Persistencia**: LocalStorage para historial de conversaciones
+- **Tipado**: TypeScript estricto
+
+## 🎨 Modos Disponibles
+
+- **Focus**: Para concentrarse en tareas específicas
+- **Debug**: Ayuda con resolución de problemas
+- **Mentor**: Consejos y guía de desarrollo
+- **Zen**: Reflexiones tranquilas y mindfulness
+
+## 📝 Licencia
+
+MIT License - ver el archivo [LICENSE](LICENSE) para más detalles.
+
+## 🤝 Contribuciones
+
+Las contribuciones son bienvenidas. Por favor:
+
+1. Fork del proyecto
+2. Crea una branch para tu feature (`git checkout -b feature/nueva-funcionalidad`)
+3. Commit tus cambios (`git commit -m 'Agrega nueva funcionalidad'`)
+4. Push a la branch (`git push origin feature/nueva-funcionalidad`)
+5. Abre un Pull Request
 
 ## Building
 
